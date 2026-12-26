@@ -16,6 +16,8 @@ Both pages follow the Xinu principle themselves: one file each, no network reque
 ## Elsewhere
 
 - Every project: [github.com/ConsciousNode](https://github.com/ConsciousNode)
+- Our homepage: [consciousnodesoftworks.neocities.org](https://consciousnodesoftworks.neocities.org)
+- Twitter: [@ConsciousNodeSW](https://x.com/ConsciousNodeSW)
 - The theoretical corpus (129 papers): [ConsciousNode/CNSW-Corpus](https://github.com/ConsciousNode/CNSW-Corpus)
 - Latest: [real DOOM, compiled by TabComp™ in a browser tab](https://consciousnode.github.io/TabComp/cartridges/DOOM.html)
 
